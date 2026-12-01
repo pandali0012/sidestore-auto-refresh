@@ -6,7 +6,7 @@
     ],
     "LiveContainer": [
       "NRG-Wardog/LiveContainer",
-      "12e77fad6517288de544e766fb0e84594c2a1912"
+      "d9d16343a7ccd5560fc16f8f9e5bd28f81351abf"
     ],
     "LiveContainer/OpenSSL": [
       "krzyzanowskim/OpenSSL",
@@ -143,7 +143,7 @@
         ".github/workflows/scheduler-preflight-regression.yml": "b1acb621318d11e31b1210926dc0c289c04802b3",
         "LiveContainer.xcodeproj/project.pbxproj": "15db64d7850e96db256404bc1693c2c24e03b1be",
         "LiveContainer/Localization.m": "de9b74a6e6d7b5d93b19021e9d18cbdd6b7892b5",
-        "LiveContainerSwiftUI/App/AppDelegate.swift": "b8e8eb59139ba35eeae4865df27b5220b166bd99",
+        "LiveContainerSwiftUI/App/AppDelegate.swift": "b0a1b51c7c69d3c2552ea464783a71e7ec364ec4",
         "LiveContainerSwiftUI/Models/LCAppModel.swift": "077602c3435020a433dfdcca7d36b44b1a88d3da",
         "LiveContainerSwiftUI/Models/V3DiagnosticProviderSequence.swift": "d6d9308e42c7919cea916b1f0b150cfd035fd597",
         "LiveContainerSwiftUI/Utilities/LCUtils.h": "f82918ca85707d68d220fc9dce411ce9c03b698d",
@@ -158,7 +158,7 @@
         "LiveContainerSwiftUI/Views/AppList/Sorting/LCCustomSortView.swift": "833508119da6b76afe9bfcf319f2b41e345324ed",
         "LiveContainerSwiftUI/Views/Settings/DataManagement/LCStorageManagementSections.swift": "1dfa4d431136ff4bf3099264b3b9820c69a91ec9",
         "LiveContainerSwiftUI/Views/Settings/DataManagement/LCStorageManagementView.swift": "6e94b578d2572be2e2c7e73354d5e56443c6e28b",
-        "LiveContainerSwiftUI/Views/Settings/LCEmbeddedSideStoreRefreshView.swift": "1d471e3d70db4501a9fb6c85b9f01416b5a860cc",
+        "LiveContainerSwiftUI/Views/Settings/LCEmbeddedSideStoreRefreshView.swift": "5895a6729f4c141e96e56883b0abae4508d2b332",
         "LiveContainerSwiftUI/Views/Settings/LCMultiLCManagementView.swift": "28ce2d6621a5a9512b07da9a79f2336e4ccb36b8",
         "LiveContainerSwiftUI/Views/Settings/LCMultitaskSettingView.swift": "4edfe376cf5264f31752c515d4c89d72a56174aa",
         "LiveContainerSwiftUI/Views/V3UnifiedShell.swift": "8dfe20afb067a9c4d7c3c25e3afdba27bc525b6f",
@@ -217,7 +217,7 @@
         "tests/test_startup_diagnosis_card.py": "64f5d544c21d538342c988797b94c3c4da856c71",
         "tests/test_startup_diagnostics.py": "ca6d8634f460aea00ceb274d777a8fdff2ff8b49"
       },
-      "tree": "5686dce86a03519a9774ef4b484f125857d6bb95"
+      "tree": "40b44c9dbd3983eeaad6b4094ff3a8728cfd4ed4"
     },
     "SideStore": {
       "baseline": "5afdedc3e50be60082ac1d405a456274920b8eab",

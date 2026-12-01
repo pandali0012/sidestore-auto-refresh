@@ -1,13 +1,29 @@
 {
   "files": {
     "LiveContainer/LiveContainerSwiftUI/App/AppDelegate.swift": {
-      "after_blob": "b8e8eb59139ba35eeae4865df27b5220b166bd99",
-      "after_commit": "12e77fad6517288de544e766fb0e84594c2a1912",
-      "after_sha256": "e1e00afd2e0ca7d09d2f017019a194d889b150631dd755e394655c8b57772e51",
+      "after_blob": "b0a1b51c7c69d3c2552ea464783a71e7ec364ec4",
+      "after_commit": "d9d16343a7ccd5560fc16f8f9e5bd28f81351abf",
+      "after_sha256": "a8b8a9f4ad3420429bdc63a87b514fa348102c4a4efe233187b3ad4da1433118",
       "before_blob": "d0db7e811591386eec23e70ab6b9b6bacdc1fb51",
       "before_commit": "5d2498d4dfffa14c031ca1481ab9f3417bfccc3f",
       "before_sha256": "acaa7ae52234ea311f13d70573f8c2202873ca43d4daaa3a2cae03c6bd495440",
       "edits": [
+        {
+          "after": "        \"Background refresh is running in limited mode. Manual Refresh All is available.\"\n",
+          "after_lines": [
+            701,
+            702
+          ],
+          "before": "        \"iOS did not register every background refresh task, so refreshes will not run on their own. Manual Refresh All still works.\" + \"\\nError ID: SS-CMD-D055\"\n"
+        },
+        {
+          "after": "            return (false, pending, \"Refresh is being verified. Check Refresh history or try again.\",\n",
+          "after_lines": [
+            1092,
+            1093
+          ],
+          "before": "            return (false, pending, \"SideStore returned without sharing installation results with LiveContainer. Refresh is unconfirmed. Review Refresh history, app expiration, and account status before an explicit retry.\",\n"
+        },
         {
           "after": "        if native.domain == \"LiveContainerRefresh.Network\", (1...4).contains(native.code) {\n",
           "after_lines": [
@@ -52,7 +68,7 @@
     },
     "LiveContainer/SideStoreSupport/SideStore.swift": {
       "after_blob": "db4a86a8fb101368d3ab7d457cf46dbffd23a2b8",
-      "after_commit": "12e77fad6517288de544e766fb0e84594c2a1912",
+      "after_commit": "d9d16343a7ccd5560fc16f8f9e5bd28f81351abf",
       "after_sha256": "eec64cca637207acd76e13ea1e0ff32017379a9867d28cc153be2028b02a25ca",
       "before_blob": "bc3ac9abcf06da62d40ec72c1e71016b249154ff",
       "before_commit": "5d2498d4dfffa14c031ca1481ab9f3417bfccc3f",

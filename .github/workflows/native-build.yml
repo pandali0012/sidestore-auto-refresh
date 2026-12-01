@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   compile:
-    if: github.repository == 'NRG-Wardog/sidestore-auto-refresh' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
+    if: github.repository == 'pandali0012/sidestore-auto-refresh' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
     runs-on: macos-26
     timeout-minutes: 100
     env:
@@ -44,7 +44,7 @@ jobs:
       - name: Checkout workflow and evidence recorder only
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          repository: NRG-Wardog/sidestore-auto-refresh
+          repository: pandali0012/sidestore-auto-refresh
           ref: ${{ github.sha }}
           path: harness
           persist-credentials: false
